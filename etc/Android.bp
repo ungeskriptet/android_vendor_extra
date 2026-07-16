@@ -1,0 +1,7 @@
+prebuilt_etc {
+    name: "sysconfig-mtg.xml",
+    src: "sysconfig-mtg.xml",
+    relative_install_path: "sysconfig",
+    filename_from_src: true,
+    product_specific: true,
+}
